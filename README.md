@@ -2,5 +2,5 @@
 
 Home page and privacy policy of Jarvis, a private single-user assistant. Published with GitHub Pages.
 
-- Home page: https://blogchik.github.io/jarvis-app/
-- Privacy policy: https://blogchik.github.io/jarvis-app/privacy.html
+- Home page: https://app.texnobus.uz/
+- Privacy policy: https://app.texnobus.uz/privacy.html
